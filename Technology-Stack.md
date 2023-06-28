@@ -21,8 +21,11 @@ MAAKSの技術スタックです。
 # Linter
 - ESlint
 - prettier
-- rubocop
+- rubocop([rubocop-fjord](https://github.com/fjordllc/rubocop-fjord) / rubocop-lsp)
 - slim-lint
+
+# テストツール
+- minitest
 
 # DB
 - PostgreSQL
