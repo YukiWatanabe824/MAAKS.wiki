@@ -13,7 +13,7 @@ MAAKSの技術スタックです。
 - Slim
 - JavaScript
 - Tailwind CSS
-- YOLP(地図) https://developer.yahoo.co.jp/webapi/map/
+- mapbox
 
 # ビルドツール
 
