@@ -26,6 +26,8 @@ MAAKSの技術スタックです。
 
 # テストツール
 - minitest
+- capybara
+- selenium
 
 # DB
 - PostgreSQL
