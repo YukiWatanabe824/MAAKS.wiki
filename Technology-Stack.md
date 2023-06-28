@@ -12,12 +12,17 @@ MAAKSの技術スタックです。
 - Ruby
 - Slim
 - JavaScript
-- Tailwind CSS
+- Tailwind CSS(tailwindcss-rails)
 - mapbox
 
 # ビルドツール
+なし※今のところ
 
-# Lineter
+# Linter
+- ESlint
+- prettier
+- rubocop
+- slim-lint
 
 # DB
 - PostgreSQL
